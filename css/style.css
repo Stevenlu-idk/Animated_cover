@@ -1,0 +1,77 @@
+@font-face {
+	font-family: 'Fraunces';
+	src:url(https://v-fonts.com/fonts/fraunces) format('woff');
+
+
+}
+
+@keyframes zap {
+
+	0%, 80%, 100% { opacity: 0; }
+	82%, 86% { opacity: 1; }
+	84%, 90% { opacity: 0; }
+	92% { opacity: 1; }
+
+}
+
+.cover {
+	margin: auto;
+	margin-top: 50px;
+	width: 456px;
+	height: 700px;
+	background-color: #1ACFFF;
+	overflow: hidden;
+
+}
+
+.words {
+	font-family: 'Fraunces';
+	position: relative;
+	left: 1opx;
+	top: 75px;
+	font-size: 50px;
+	font-weight: 900;
+	text-transform: uppercase;
+	text-align: center;
+}
+
+.author {
+	font-family: 'Fraunces';
+	position: relative;
+	left: 1opx;
+	top: 90px;
+	font-size: 30px;
+	font-weight: 900;
+	text-transform: uppercase;
+	text-align: center;
+}
+
+
+
+.cloud {
+
+	position: absolute;
+	width: 300px;
+	height: 300px;
+	right: 475px;
+	bottom: 150px;
+	background-image: url("../images/Group 1.svg");
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-position: center
+
+}
+
+.lightning {
+	position: absolute;
+	width: 300px;
+	height: 300px;
+	left: 475px;
+	top: 400px;
+	background-image: url("../images/Pls work.svg");
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-position: center;
+	animation: zap 2s infinite;
+}
+
